@@ -13,7 +13,7 @@ def most_varied_visitor(visits):
 
     # Now check the winner
     max_count = 0
-    winner = ''
+    winner = None
 
     for visitor in freq_map:
 
